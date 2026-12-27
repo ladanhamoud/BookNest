@@ -1,16 +1,76 @@
-# React + Vite
+BookNest – Online Book Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+BookNest is a modern and responsive online bookstore website built with React and Vite as part of my SaiKet Systems MERN Stack Development Internship.
 
-Currently, two official plugins are available:
+🌟 About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+BookNest provides a clean and user-friendly homepage for an online bookstore. It is designed to offer visitors a simple and enjoyable browsing experience across desktop and mobile devices.
 
-## React Compiler
+✨ Level 1 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Custom BookNest logo and branding.
+- Responsive navigation bar.
+- Mobile hamburger menu.
+- Hero section with a welcome message.
+- Responsive homepage layout.
+- Footer with quick links and contact information.
+- Mobile-friendly design.
 
-## Expanding the Oxlint configuration
+🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+
+
+## 📸 Screenshots
+
+### Desktop Homepage
+![Desktop Homepage](./screenshots/desktop-homepage.png)
+
+### Mobile Homepage
+![Mobile Homepage](./screenshots/mobile-homepage.png)
+
+### Mobile Navigation Menu
+![Mobile Menu](./screenshots/mobile-menu.png)
+
+### Mobile Footer
+![Mobile Footer](./screenshots/mobile-footer.png)
+
+🚀 Getting Started
+
+To run this project locally:
+
+1. Clone the repository:
+   
+   git clone https://github.com/ladanhamoud/BookNest.git
+
+2. Navigate to the project folder:
+   
+   cd BookNest
+
+3. Install dependencies:
+   
+   npm install
+
+4. Start the development server:
+   
+   npm run dev
+
+👩‍💻 Developer
+
+Ladan Mohamud Hamud
+
+- GitHub: "@ladanhamoud" (https://github.com/ladanhamoud)
+
+🎓 Internship
+
+SaiKet Systems – MERN Stack Development Internship
+
+Project: BookNest – Online Book Store
+
+---
+
+Built with ❤️ as part of my learning journey in Full Stack Development.
